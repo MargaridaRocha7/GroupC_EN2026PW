@@ -1,0 +1,18 @@
+EN2026GroupC.txt
+Como é que a orientação e textura do tronco, a presença de musgo e a distância à estrada influenciam a cobertura de líquenes no Instituto Superior de Agronomia?
+Ana Cardoso 61657, Margarida Rocha 63536
+Instituto Superior de Agronomia (ISA)
+29/10, 1/11, 3/11, 8/11, 20/11 e 22/11
+ID,lat,long,sps,musg_n,musg_s,c_liq_n,c_liq_s,c_liq_t,dist_1,dist_3
+número de identificação da árvore observada  
+latitude - °N, graus decimais
+longitude - °W, graus decimais
+espécie - Celtis australis, Cercis siliquastrum, Fraxinus angustifolia
+presença de musgo (face norte) - SIM/NÃO
+presença de musgo (face sul) - SIM/NÃO
+cobertura de líquenes - % face norte
+cobertura de líquenes - % face sul 
+cobertura total de líquenes - % 
+distância à estrada mais próxima de nível 1 - m
+distância à estrada mais próxima de nível 3 - m
+102 
